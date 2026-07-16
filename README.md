@@ -19,6 +19,10 @@ During the creation and deployment of this webpage, the following actions were c
 6. Committed and pushed project via Git to GitHub repository.
 7. Creation of fix-title branch to edit title of page.
 8. Creation and submission of pull request to GitHub for fix-title.
+9. Creation of contact form.
+10. Changed image.
+11. Changed color scheme.
+12. Merged master branch with fix-title branch.
 
 ## What I Learned
 
@@ -28,3 +32,4 @@ During the creation and deployment of this webpage, the following actions were c
 - How to commit and push projects to GitHub.
 - How to create and format README.
 - The purpose and function of pull requests.
+- How to edit CSS of form inputs.
