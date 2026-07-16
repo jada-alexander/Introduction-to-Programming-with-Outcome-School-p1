@@ -5,9 +5,6 @@ h1 {
 
 p {
     color: black;
-    margin-left: 150px;
-    margin-right: 150px;
-    padding-bottom: 25px;
 }
 
 body {
@@ -15,6 +12,38 @@ body {
     text-align: center;
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: deeppink;
+    margin-left: 150px;
+    margin-right: 150px;
+    padding-bottom: 25px;
+}
+
+a {
+    text-decoration-color: deeppink;
+}
+
+button {
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    background-color: orchid;
+    border: 2px solid black;
+}
+
+button:hover {
+    background-color: blueviolet;
+}
+
+.button-rotation {
+    display: inline-flex;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    padding-right: 10px;
 }
 
 img {
