@@ -1,21 +1,59 @@
 h1 {
-    color: blue;
+    color: deeppink;
     font-size: 50px;
 }
 
 p {
-    color: white;
+    color: black;
     margin-left: 150px;
     margin-right: 150px;
     padding-bottom: 25px;
 }
 
 body {
-    background-color: black;
+    background-color: lightpink;
     text-align: center;
     font-family: Georgia, 'Times New Roman', Times, serif;
+    color: deeppink;
 }
 
 img {
     border: 5px solid white;
+}
+
+hr {
+    border: 1px solid grey;
+}
+
+form {
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
+label {
+    color: black;
+    width: 30%;
+    text-align: right;
+    padding-right: 10px;
+    float: left;
+}
+
+input {
+    border: 1px solid black;
+    width: 65%;
+    float: right;
+}
+
+input[type="submit"] {
+    background-color: lightgreen;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    margin-bottom: 25px;
+}
+
+input[type="submit"]:hover {
+    border: 2px solid black;
 }
