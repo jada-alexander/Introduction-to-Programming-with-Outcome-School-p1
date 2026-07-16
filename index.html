@@ -2,11 +2,34 @@
 <head>
     <title>Hello</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        form {
+            color: white;
+        }
+    </style>
 </head>
 <body>
     <h1>Hello From Branch</h1>
     <p>My interests include programming, web development, art, culinary, Japanese media, psychological horror, and much, much more! I aspire to become a software engineer that focuses on creating projects with impact and meaning. Although there may be issues along the way, I am optimistic about the future. Let's create a brighter future together!</p>
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZVnLJ8B2hn-NAYN94m-0wZ9oc2e6-mFmlbTJ2T-HHNg&s=10">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQySXKTlsUbD_MzIz-h3XuqaaGuh3YtaLlx3BaBfIfLxw&s=10" alt="Photo of palm tree and tree branches against sky above the white sandy beach and crystel clear water.">
+    <br><br>
+    <hr>
+    <h3>Want to get in touch?</h3>
+    <form>
+        <label for="FName">First Name: *</label>
+        <input type="text" id="FName" name="First Name" placeholder="Mary" required><br><br>
+
+        <label for="LName">Last Name: *</label>
+        <input type="text" id="LName" name="Last Name" placeholder="Sue" required><br><br>
+
+        <label for="email">E-mail Address: *</label>
+        <input id="email" type="email" name="E-mail" placeholder="marysue123@gmail.com" required><br><br>
+
+        <label for="message">Message: *</label>
+        <input id="message" type="textarea" name="Message" rows="100" cols="50" placeholder="Type your message here..." required><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
     <script src="script.js"></script>
 </body>
 </html>
