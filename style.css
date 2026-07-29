@@ -1,3 +1,55 @@
+body {
+    background-color: lightpink;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: deeppink;
+    padding-bottom: 25px;
+    margin: 0;
+}
+
+header {
+    background-color: white;
+    padding: 15px;
+}
+
+/* Add: */
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: darkslateblue;
+    font-size: 1.5em;
+    align-items: right;
+}
+
+.nav-links a:hover {
+
+}
+
+#contact-pg {
+    border: 3px solid darkslateblue;
+    border-radius: 50%;
+}
+
+a {
+    text-decoration-color: deeppink;
+}
+
+section {
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
 h1 {
     color: deeppink;
     font-size: 50px;
@@ -7,25 +59,18 @@ p {
     color: black;
 }
 
-body {
-    background-color: lightpink;
-    text-align: center;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    color: deeppink;
-    margin-left: 150px;
-    margin-right: 150px;
-    padding-bottom: 25px;
-}
-
-a {
-    text-decoration-color: deeppink;
+.buttons {
+    display: flex;
+    flex-direction: column;
+    padding-right: 10px;
+    align-self: center;
 }
 
 button {
-    padding-left: 50px;
-    padding-right: 50px;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-left: 3.75em;
+    padding-right: 3.75em;
+    padding-top: 0.75em;
+    padding-bottom: 0.75em;
     color: white;
     background-color: orchid;
     border: 2px solid black;
@@ -37,17 +82,52 @@ button:hover {
 
 .button-rotation {
     display: inline-flex;
-    align-items: center;
-}
-
-.buttons {
-    display: flex;
-    flex-direction: column;
-    padding-right: 10px;
+    align-items: stretch;
+    height: 20em;
 }
 
 img {
     border: 5px solid white;
+    height: 20em;
+    width: auto;
+    object-fit: cover;
+}
+
+/* Styling for the individual card elements */
+.project-card {
+    background-color: #ffffff; /* Clean white background container */
+    border: 2px solid purple; /* Matches your pink color theme accent line */
+    border-radius: 8px; /* Gives smooth, rounded corners */
+    padding: 20px; /* Generates spacing inside the card */
+    margin: 10px 0; /* Generates vertical separation margins */
+    text-align: center; /* Centers the text within each box */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Adds a soft visual drop-shadow depth */
+}
+
+/* Enhancing the inner text sizing */
+.project-card h3 {
+    margin-top: 0;
+    color: orchid; /* Keeps headers consistent with your theme color */
+}
+
+.project-card p {
+    color: #4a5568; /* Slightly softer color tone for body text readability */
+    font-size: 0.95rem;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    border: 1px solid purple;
+    border-radius: 8px;
+}
+
+@media (min-width: 320px) {
+    .cards {
+        flex-direction: row;
+    }
 }
 
 hr {
