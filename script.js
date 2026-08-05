@@ -1,10 +1,10 @@
-console.log("Hello from JS")
+console.log("Hello from JS.")
 console.log("My first website!");
 
 let a = 10;
 let b = 5;
 let input = " jada ";
-let name = "Jada Alexander";
+let name = "Jada Alexander ";
 let email = "jada.alexander1@my.uwi.edu";
 let password = "Student123!";
 
@@ -46,7 +46,7 @@ if (name === "") {
     console.log("Please input full name.");
 }
 else {
-    console.log("Your name is ", name, ".");
+    console.log("Your name is", name, ".");
 }
 
 if (email === "") {
@@ -59,11 +59,11 @@ else {
     console.log("Your is e-mail address is", email, ".");
 }
 
-if (password.length < 8) {
+if (password.length <= 7) {
     console.log("Please ensure your password is at least 8 characters long.");
 }
 else {
-    console.log("Your password is ", password, ".");
+    console.log("Your password is", password, ".");
     console.log("Please remember your password for future login.");
 }
 
