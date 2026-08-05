@@ -33,7 +33,10 @@ nav {
 }
 
 .nav-links a:hover {
-
+    position: relative;
+    padding-bottom: 5px;
+    text-decoration: none;
+    display: inline-block;
 }
 
 #contact-pg {
